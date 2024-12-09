@@ -1,6 +1,8 @@
 # **Main branch protection**
 1. **Main branch**** is **read-only**. Users **cannot push** directly to this branch.
+
 2. **Pull Requests(PR)** are required for merging.
+
 3. **Approvals Required**.
 
 
@@ -10,6 +12,7 @@
 # **Branch**
 1. Each collaborator should work in a **feature branch**.
     * Example: 'feature/login-page', 'feature/fix-navbar'.
+
 2. It is recommended to create **feature branch** in the **issue section**, and the branch should be based on the **develop branch**.
 
 
@@ -19,8 +22,10 @@
 2. All collaborators can review the changes in the **Files changed** tab of Pull Request section.
 
 3. At least **two approvals** from collborators are required to merge a PR.
+
 4. The merge flow should follow this sequence:
     '[feature -> develop -> main]'
+
 5. Steps to create a Pull Requests:
     1. Click **New Pull Request**.
     2. Set **Base** and **Compar** at the top left forner.
@@ -36,8 +41,10 @@
 ```
 # Pull the latest changes from develop
 git pull origin develop
+
 # Switch to the feature branch
 git switch feature
+
 #Merge the develop branch into the feature branch
 git merge develop
 
