@@ -1,42 +1,42 @@
 # **Main branch protection**
-1. `Main branch` is `read-only`. Users **cannot push** directly to this branch.
+1. `Main branch` is `read-only.` Users `cannot push` directly to this branch.
 
-2. **Pull Requests(PR)** are required for merging.
+2. `Pull Requests(PR)` are required for merging.
 
-3. **Approvals Required**.
+3. `Approvals Required.`
 
 
 # **Project**
-1. All progress and features should be recorded in the **Projcet section** to ensure tracking and collaboration.
+1. All progress and features should be recorded in the `Projcet section` to ensure tracking and collaboration.
 
 # **Branch**
-1. Each collaborator should work in a **feature branch**.
-    * Example: 'feature/login-page', 'feature/fix-navbar'.
+1. Each collaborator should work in a `feature branch.`
+    * Example: `feature/login-page`, `feature/fix-navbar`
 
-2. It is recommended to create **feature branch** in the **issue section**, and the branch should be based on the **develop branch**.
+2. It is recommended to create `feature branch` in the `issue section`, and the branch should be based on the `develop branch.`
 
 
 # **Pull Request(PR) Rules**
-1. All commits from a **feature branch** must be merged via a **Pull Request**.
+1. All commits from a `feature branch` must be merged via a `Pull Request.`
 
-2. All collaborators can review the changes in the **Files changed** tab of Pull Request section.
+2. All collaborators can review the changes in the `Files changed` tab of Pull Request section.
 
-3. At least **two approvals** from collborators are required to merge a PR.
+3. At least `two approvals` from collborators are required to merge a PR.
 
 4. The merge flow should follow this sequence:
     '[feature -> develop -> main]'
 
 5. Steps to create a Pull Requests:
-    * Click **New Pull Request**.
-    * Set **Base** and **Compar** at the top left forner.
-    * Click the **Create Pull Request** button.
+    * Click `New Pull Request`.
+    * Set `Base` and `Compare` at the top left forner.
+    * Click the `Create Pull Request` button.
 
 
 # **Conflict Resolution**
-1. If the confilct occurs due to changes in **develop branch**:
-    * Pull the lateds changes from the **develop branch** to your local repository.
-    * Merge the **develop branch** into your **feature branch** to resolve conflict.
-    * Push the updated **feature branch** again after resolving conflicts.
+1. If the confilct occurs due to changes in `develop branch:`
+    * Pull the lateds changes from the `develop branch` to your local repository.
+    * Merge the `develop branch` into your `feature branch` to resolve conflict.
+    * Push the updated `feature branch` again after resolving conflicts.
 
 ```
 # Pull the latest changes from develop
