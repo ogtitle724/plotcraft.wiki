@@ -35,6 +35,7 @@ KEYWORD: descriptive summary of the change
 * FIX: Resolve crash on user logout
 * UPDATE: Improve error messages on registration form
 
+
 1. **Bug Fixs**
     |  **Keyword**  | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
