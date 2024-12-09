@@ -22,9 +22,9 @@
 
 # **Commit**
 1. Bug Fix
-|**keyWord**|**Meaning**|
-|-------------|-------------|
-| **FIX** | Indicates that the commits fixes a bug or an issues. |
+    |**keyWord**|**Meaning**|
+    |-------------|-------------|
+    | **FIX** | Indicates that the commits fixes a bug or an issues. |
 2. Feature Implementation
 
 3. Updates
