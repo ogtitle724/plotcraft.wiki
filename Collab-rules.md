@@ -4,8 +4,7 @@
 2. `Pull Requests(PR)` are required for merging.
 
 3. `Approvals Required.`
-
-<br><br><br><br><br><br>
+<br><br><br>
 
 # **Project**
 1. All progress and features should be recorded in the `Projcet section` to ensure tracking and collaboration.
