@@ -30,7 +30,7 @@
     | **BUGFIX**    | Emphasizes the resolution of a specific bug.                               |
     | **PATCH**     | Refers to applying a small code change to fix a bug or problem.            |
     | **RESOLVE**   | Used when a bug or issue is resolved, often linked to an issue tracker.    |
-<br><br>
+<br>
 
 2. **Feature Implementation**
     | **Keyword**   | **Meaning**                                                                 |
