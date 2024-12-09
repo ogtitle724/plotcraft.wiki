@@ -139,7 +139,7 @@ KEYWORD: descriptive summary of the change
 3. At least `two approvals` from collborators are required to merge a PR.
 
 4. The merge flow should follow this sequence:
-    * '[feature -> develop -> main]'
+    * `feature -> develop -> main`
 
 5. Steps to create a Pull Requests:
     * Click `New Pull Request`.
