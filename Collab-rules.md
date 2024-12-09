@@ -1,5 +1,5 @@
 # **Main branch protection**
-1. 'Main branch' is 'read-only'. Users **cannot push** directly to this branch.
+1. `Main branch` is `read-only`. Users **cannot push** directly to this branch.
 
 2. **Pull Requests(PR)** are required for merging.
 
