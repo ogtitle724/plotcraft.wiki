@@ -22,10 +22,13 @@
 
 # Conflict
 1. If the confilct occurs because of the changes in develop branch, '**pull**' the '**develop branch**' to '**local**' and '**merge**' it to your '**feature branch**' for resolve the conflict. and then push the feature branch again
+
 ```
 git pull origin develop
 git switch feature
 git merge develop
+
 //fix the and commit result.
+
 git push
 ```
