@@ -15,7 +15,9 @@
 
 # **Pull Request(PR) Rules**
 1. All commits from a **feature branch** must be merged via a **Pull Request**.
+
 2. All collaborators can review the changes in the **Files changed** tab of Pull Request section.
+
 3. At least **two approvals** from collborators are required to merge a PR.
 4. The merge flow should follow this sequence:
     '[feature -> develop -> main]'
