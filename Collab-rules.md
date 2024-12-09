@@ -37,7 +37,7 @@ KEYWORD: descriptive summary of the change
 <br><br><br>
 
 ## **Commit Keywords**
-### **Bug Fixs**
+1. **Bug Fixs**
 
     |  **Keyword**  | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
