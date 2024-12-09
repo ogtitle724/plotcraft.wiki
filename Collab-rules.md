@@ -38,6 +38,7 @@ KEYWORD: descriptive summary of the change
 
 ## **Commit Keywords**
 1. **Bug Fixs**
+
     |  **Keyword**  | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **FIX**       | Indicates that the commit fixes a bug or an issue.                         |
