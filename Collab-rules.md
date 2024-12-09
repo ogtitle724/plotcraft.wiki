@@ -34,8 +34,9 @@ KEYWORD: descriptive summary of the change
 * ADD: Login page functionality
 * FIX: Resolve crash on user logout
 * UPDATE: Improve error messages on registration form
+<br><br><br>
 
-## **Keywords**
+## **Commit Keywords**
 1. **Bug Fixs**
     |  **Keyword**  | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
