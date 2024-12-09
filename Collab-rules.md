@@ -22,7 +22,7 @@
 
 # **Commit**
 1. **Bug Fixs**
-    | :**Keyword**:   | :**Meaning**:                                                                 |
+    |:**Keyword**:| :**Meaning**:                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **FIX**       | Indicates that the commit fixes a bug or an issue.                         |
     | **BUGFIX**    | Emphasizes the resolution of a specific bug.                               |
