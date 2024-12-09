@@ -23,8 +23,17 @@
 
 
 # **Commit**
-All Commits must consist of `KEYWORD : description`
-    * Example: `ADD: login page`
+All commit messages must follow a structured format for clarity and consistency.
+
+## **Commit Format**
+```
+KEYWORD: descriptive summary of the change
+```
+
+**Examples:**
+* ADD: Login page functionality
+* FIX: Resolve crash on user logout
+* UPDATE: Improve error messages on registration form
 
 1. **Bug Fixs**
     |  **Keyword**  | **Meaning**                                                                 |
