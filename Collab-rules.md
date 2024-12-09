@@ -8,11 +8,13 @@
 
 # Branch
 1. The development of each collaborator should be processed in `**feature branch**`
-2. All the '**feature branches**' should be created based on '**develop branch**' in '**issue**'
+2. It is recommended to create '**feature branch**' in '**issue**' based on '**develop branch**'
 
 # PR Rules
 1. The commits from feature branch should be merged through '**Pull Request.**'
+2. For merging the PR, At least 2 collborator's approve needed
 2. Merge flow '**[feature -> develop -> main]**'
+3. '**Pull requests**' - '**New pull requests**' - '**Set base, compare at the top left corner**' - '**Click create pull request button**'
 
 # Conflict
 1. If the confilct occurs because of the change in develop branch, '**pull**' the '**develop branch**' to '**local**' and '**merge**' it to your '**feature branch**' for resolve the conflict. and then push the feature branch again
