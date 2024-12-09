@@ -129,6 +129,7 @@
     * Pull the lateds changes from the `develop branch` to your local repository.
     * Merge the `develop branch` into your `feature branch` to resolve conflict.
     * Push the updated `feature branch` again after resolving conflicts.
+<br>
 
 ```
 # Pull the latest changes from develop
