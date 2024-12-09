@@ -23,6 +23,9 @@
 
 
 # **Commit**
+All Commits must consist of `KEYWORD : description`
+    * Example: `ADD: login page`
+
 1. **Bug Fixs**
     |  **Keyword**  | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
