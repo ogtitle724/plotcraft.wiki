@@ -25,6 +25,7 @@
 # **Commit**
 All commit messages must follow a structured format for clarity and consistency.
 
+
 ## **Commit Format**
 ```
 KEYWORD: descriptive summary of the change
