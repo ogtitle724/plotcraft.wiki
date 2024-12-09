@@ -16,7 +16,7 @@
 1. Each collaborator should work in a `feature branch.`
 
     * Example: `feature/login-page`, `feature/fix-navbar`
-
+<br><br>
 
 2. It is recommended to create `feature branch` in the `issue section`, and the branch should be based on the `develop branch.`
 <br><br><br><br>
