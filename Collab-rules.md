@@ -25,7 +25,7 @@
 # **Commit**
 All commit messages must follow a structured format for clarity and consistency.
 
-**Commit Format**
+## **Commit Format**
 ```
 KEYWORD: descriptive summary of the change
 ```
@@ -35,7 +35,7 @@ KEYWORD: descriptive summary of the change
 * FIX: Resolve crash on user logout
 * UPDATE: Improve error messages on registration form
 
-
+## **Keywords**
 1. **Bug Fixs**
     |  **Keyword**  | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
