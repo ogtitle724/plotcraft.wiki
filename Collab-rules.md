@@ -31,9 +31,9 @@ KEYWORD: descriptive summary of the change
 ```
 
 **Examples**
-* ADD: Login page functionality
-* FIX: Resolve crash on user logout
-* UPDATE: Improve error messages on registration form
+* `ADD: Login page functionality`
+* `FIX: Resolve crash on user logout`
+* `UPDATE: Improve error messages on registration form`
 <br><br><br>
 
 ## **Commit Keywords**
