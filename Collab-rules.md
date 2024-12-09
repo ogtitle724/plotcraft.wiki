@@ -1,247 +1,139 @@
-### 1. **Bug Fixes**
-<table>
-  <thead>
-    <tr style="background-color: #d3d3d3;">
-      <th><b>Keyword</b></th>
-      <th><b>Meaning</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>FIX</b></td>
-      <td>Indicates that the commit fixes a bug or an issue.</td>
-    </tr>
-    <tr>
-      <td><b>BUGFIX</b></td>
-      <td>Emphasizes the resolution of a specific bug.</td>
-    </tr>
-    <tr>
-      <td><b>PATCH</b></td>
-      <td>Refers to applying a small code change to fix a bug or problem.</td>
-    </tr>
-    <tr>
-      <td><b>RESOLVE</b></td>
-      <td>Used when a bug or issue is resolved, often linked to an issue tracker.</td>
-    </tr>
-  </tbody>
-</table>
+# **Main branch protection**
+1. `Main branch` is `read-only.` Users `cannot push` directly to this branch.
 
-### 2. **Feature Implementation**
-<table>
-  <thead>
-    <tr style="background-color: #d3d3d3;">
-      <th><b>Keyword</b></th>
-      <th><b>Meaning</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>ADD</b></td>
-      <td>Indicates new functionality, files, or features are added.</td>
-    </tr>
-    <tr>
-      <td><b>IMPLEMENT</b></td>
-      <td>Specifies the addition or completion of a new feature.</td>
-    </tr>
-    <tr>
-      <td><b>INTRODUCE</b></td>
-      <td>Introduces a new concept, feature, or framework in the codebase.</td>
-    </tr>
-    <tr>
-      <td><b>CREATE</b></td>
-      <td>Highlights the creation of a new component, file, or feature.</td>
-    </tr>
-  </tbody>
-</table>
+2. `Pull Requests(PR)` are required for merging.
 
-### 3. **Updates**
-<table>
-  <thead>
-    <tr style="background-color: #d3d3d3;">
-      <th><b>Keyword</b></th>
-      <th><b>Meaning</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>UPDATE</b></td>
-      <td>Denotes changes or improvements to existing features or files.</td>
-    </tr>
-    <tr>
-      <td><b>UPGRADE</b></td>
-      <td>Refers to upgrading dependencies, libraries, or frameworks.</td>
-    </tr>
-    <tr>
-      <td><b>REFINE</b></td>
-      <td>Indicates minor improvements or optimizations in the code.</td>
-    </tr>
-    <tr>
-      <td><b>ENHANCE</b></td>
-      <td>Emphasizes performance or usability improvements.</td>
-    </tr>
-  </tbody>
-</table>
+3. `Approvals Required.`
 
-### 4. **Refactoring**
-<table>
-  <thead>
-    <tr style="background-color: #d3d3d3;">
-      <th><b>Keyword</b></th>
-      <th><b>Meaning</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>REFACTOR</b></td>
-      <td>Refers to restructuring the code without changing its behavior.</td>
-    </tr>
-    <tr>
-      <td><b>CLEANUP</b></td>
-      <td>Focuses on removing unnecessary code or files.</td>
-    </tr>
-    <tr>
-      <td><b>RENAME</b></td>
-      <td>Indicates renaming files, variables, or functions.</td>
-    </tr>
-    <tr>
-      <td><b>MOVE</b></td>
-      <td>Refers to relocating files or code within the repository.</td>
-    </tr>
-  </tbody>
-</table>
 
-### 5. **Documentation**
-<table>
-  <thead>
-    <tr style="background-color: #d3d3d3;">
-      <th><b>Keyword</b></th>
-      <th><b>Meaning</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>DOCS</b></td>
-      <td>Refers to changes in documentation.</td>
-    </tr>
-    <tr>
-      <td><b>COMMENT</b></td>
-      <td>Adding or modifying comments in the code.</td>
-    </tr>
-    <tr>
-      <td><b>EXAMPLE</b></td>
-      <td>Provides sample code or usage examples.</td>
-    </tr>
-  </tbody>
-</table>
 
-### 6. **Testing**
-<table>
-  <thead>
-    <tr style="background-color: #d3d3d3;">
-      <th><b>Keyword</b></th>
-      <th><b>Meaning</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>TEST</b></td>
-      <td>Adds or modifies test cases.</td>
-    </tr>
-    <tr>
-      <td><b>COVERAGE</b></td>
-      <td>Indicates improvements in test coverage.</td>
-    </tr>
-    <tr>
-      <td><b>MOCK</b></td>
-      <td>Refers to the creation or use of mock data for testing.</td>
-    </tr>
-  </tbody>
-</table>
+# **Project**
+1. All progress and features should be recorded in the `Projcet section` to ensure tracking and collaboration.
 
-### 7. **Dependency Management**
-<table>
-  <thead>
-    <tr style="background-color: #d3d3d3;">
-      <th><b>Keyword</b></th>
-      <th><b>Meaning</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>DEPENDENCY</b></td>
-      <td>Adds or updates project dependencies.</td>
-    </tr>
-    <tr>
-      <td><b>BUMP</b></td>
-      <td>Indicates version upgrades for dependencies.</td>
-    </tr>
-    <tr>
-      <td><b>INSTALL</b></td>
-      <td>Refers to adding a new dependency or library.</td>
-    </tr>
-  </tbody>
-</table>
 
-### 8. **Reverting Changes**
-<table>
-  <thead>
-    <tr style="background-color: #d3d3d3;">
-      <th><b>Keyword</b></th>
-      <th><b>Meaning</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>REVERT</b></td>
-      <td>Reverts a previous commit or change.</td>
-    </tr>
-    <tr>
-      <td><b>ROLLBACK</b></td>
-      <td>Alternative to `REVERT`, emphasizes undoing a larger change.</td>
-    </tr>
-  </tbody>
-</table>
 
-### 9. **Style and Formatting**
-<table>
-  <thead>
-    <tr style="background-color: #d3d3d3;">
-      <th><b>Keyword</b></th>
-      <th><b>Meaning</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>STYLE</b></td>
-      <td>Refers to code style changes (e.g., indentation, formatting).</td>
-    </tr>
-    <tr>
-      <td><b>FORMAT</b></td>
-      <td>Focuses on reformatting code for consistency.</td>
-    </tr>
-  </tbody>
-</table>
+# **Branch**
+1. Each collaborator should work in a `feature branch.`
+    * Example: `feature/login-page`, `feature/fix-navbar`
 
-### 10. **Miscellaneous Keywords**
-<table>
-  <thead>
-    <tr style="background-color: #d3d3d3;">
-      <th><b>Keyword</b></th>
-      <th><b>Meaning</b></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>REMOVE</b></td>
-      <td>Deletes files, code, or dependencies.</td>
-    </tr>
-    <tr>
-      <td><b>DEPRECATE</b></td>
-      <td>Marks a feature or method as deprecated.</td>
-    </tr>
-    <tr>
-      <td><b>CONFIG</b></td>
-      <td>Refers to configuration changes.</td>
-    </tr>
-  </tbody>
-</table>
+2. It is recommended to create `feature branch` in the `issue section`, and the branch should be based on the `develop branch.`
+
+
+
+# **Commit**
+1. **Bug Fixs**
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **FIX**       | Indicates that the commit fixes a bug or an issue.                         |
+    | **BUGFIX**    | Emphasizes the resolution of a specific bug.                               |
+    | **PATCH**     | Refers to applying a small code change to fix a bug or problem.            |
+    | **RESOLVE**   | Used when a bug or issue is resolved, often linked to an issue tracker.    |
+
+2. **Feature Implementation**
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **ADD**       | Indicates new functionality, files, or features are added.                 |
+    | **IMPLEMENT** | Specifies the addition or completion of a new feature.                     |
+    | **INTRODUCE** | Introduces a new concept, feature, or framework in the codebase.           |
+    | **CREATE**    | Highlights the creation of a new component, file, or feature.              |
+
+3. **Updates**
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **UPDATE**    | Denotes changes or improvements to existing features or files.             |
+    | **UPGRADE**   | Refers to upgrading dependencies, libraries, or frameworks.                |
+    | **REFINE**    | Indicates minor improvements or optimizations in the code.                 |
+    | **ENHANCE**   | Emphasizes performance or usability improvements.                          |
+
+4. **Refactoring**
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **REFACTOR**  | Refers to restructuring the code without changing its behavior.            |
+    | **CLEANUP**   | Focuses on removing unnecessary code or files.                             |
+    | **RENAME**    | Indicates renaming files, variables, or functions.                         |
+    | **MOVE**      | Refers to relocating files or code within the repository.                  |
+
+5. **Documentation**
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **DOCS**      | Refers to changes in documentation.                                        |
+    | **COMMENT**   | Adding or modifying comments in the code.                                  |
+    | **EXAMPLE**   | Provides sample code or usage examples.                                    |
+
+6. **Testing**
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **TEST**      | Adds or modifies test cases.                                               |
+    | **COVERAGE**  | Indicates improvements in test coverage.                                   |
+    | **MOCK**      | Refers to the creation or use of mock data for testing.                    |
+
+
+7. **Dependency Management**
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **DEPENDENCY**| Adds or updates project dependencies.                                      |
+    | **BUMP**      | Indicates version upgrades for dependencies.                              |
+    | **INSTALL**   | Refers to adding a new dependency or library.                              |
+
+
+8. **Reverting Changes**
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **REVERT**    | Reverts a previous commit or change.                                       |
+    | **ROLLBACK**  | Alternative to `REVERT`, emphasizes undoing a larger change.               |
+
+9. **Style and Formatting**
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **STYLE**     | Refers to code style changes (e.g., indentation, formatting).              |
+    | **FORMAT**    | Focuses on reformatting code for consistency.                              |
+
+10. **Miscellaneous Keywords**
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **REMOVE**    | Deletes files, code, or dependencies.                                      |
+    | **DEPRECATE** | Marks a feature or method as deprecated.                                   |
+    | **CONFIG**    | Refers to configuration changes.                                           |
+
+
+
+# **Pull Request(PR) Rules**
+1. All commits from a `feature branch` must be merged via a `Pull Request.`
+
+2. All collaborators can review the changes in the `Files changed` tab of Pull Request section.
+
+3. At least `two approvals` from collborators are required to merge a PR.
+
+4. The merge flow should follow this sequence:
+    '[feature -> develop -> main]'
+
+5. Steps to create a Pull Requests:
+    * Click `New Pull Request`.
+    * Set `Base` and `Compare` at the top left forner.
+    * Click the `Create Pull Request` button.
+
+
+
+# **Conflict Resolution**
+1. If the confilct occurs due to changes in `develop branch:`
+    * Pull the lateds changes from the `develop branch` to your local repository.
+    * Merge the `develop branch` into your `feature branch` to resolve conflict.
+    * Push the updated `feature branch` again after resolving conflicts.
+
+```
+# Pull the latest changes from develop
+git pull origin develop
+
+# Switch to the feature branch
+git switch feature
+
+#Merge the develop branch into the feature branch
+git merge develop
+
+# Fix conflicts, then stage and commit the resolved files
+git add .
+git commit -m "RESOLVE conflict with develop branch"
+
+# Push the updated feature branch
+git push
+```
