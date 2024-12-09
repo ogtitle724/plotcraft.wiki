@@ -21,7 +21,7 @@
 
 
 # **Commit**
-1. Bug Fixs
+1. **Bug Fixs**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **FIX**       | Indicates that the commit fixes a bug or an issue.                         |
@@ -29,7 +29,7 @@
     | **PATCH**     | Refers to applying a small code change to fix a bug or problem.            |
     | **RESOLVE**   | Used when a bug or issue is resolved, often linked to an issue tracker.    |
 
-2. Feature Implementation
+2. **Feature Implementation**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **ADD**       | Indicates new functionality, files, or features are added.                 |
@@ -37,7 +37,7 @@
     | **INTRODUCE** | Introduces a new concept, feature, or framework in the codebase.           |
     | **CREATE**    | Highlights the creation of a new component, file, or feature.              |
 
-3. Updates
+3. **Updates**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **UPDATE**    | Denotes changes or improvements to existing features or files.             |
@@ -45,7 +45,7 @@
     | **REFINE**    | Indicates minor improvements or optimizations in the code.                 |
     | **ENHANCE**   | Emphasizes performance or usability improvements.                          |
 
-4. Refactoring
+4. **Refactoring**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **REFACTOR**  | Refers to restructuring the code without changing its behavior.            |
@@ -53,14 +53,14 @@
     | **RENAME**    | Indicates renaming files, variables, or functions.                         |
     | **MOVE**      | Refers to relocating files or code within the repository.                  |
 
-5. Documentation
+5. **Documentation**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **DOCS**      | Refers to changes in documentation.                                        |
     | **COMMENT**   | Adding or modifying comments in the code.                                  |
     | **EXAMPLE**   | Provides sample code or usage examples.                                    |
 
-6. Testing
+6. **Testing**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **TEST**      | Adds or modifies test cases.                                               |
@@ -68,7 +68,7 @@
     | **MOCK**      | Refers to the creation or use of mock data for testing.                    |
 
 
-7. Dependency Management
+7. **Dependency Management**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **DEPENDENCY**| Adds or updates project dependencies.                                      |
@@ -76,19 +76,19 @@
     | **INSTALL**   | Refers to adding a new dependency or library.                              |
 
 
-8. Reverting Changes.
+8. **Reverting Changes**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **REVERT**    | Reverts a previous commit or change.                                       |
     | **ROLLBACK**  | Alternative to `REVERT`, emphasizes undoing a larger change.               |
 
-9. Style and Formatting
+9. **Style and Formatting**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **STYLE**     | Refers to code style changes (e.g., indentation, formatting).              |
     | **FORMAT**    | Focuses on reformatting code for consistency.                              |
 
-10. Miscellaneous Keywords
+10. **Miscellaneous Keywords**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **REMOVE**    | Deletes files, code, or dependencies.                                      |
