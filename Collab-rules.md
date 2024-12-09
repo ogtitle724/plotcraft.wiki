@@ -9,7 +9,7 @@
 
 # **Branch**
 1. Each collaborator should work in a **feature branch**.
-  * Example: 'feature/login-page', 'feature/fix-navbar'.
+    * Example: 'feature/login-page', 'feature/fix-navbar'.
 2. It is recommended to create **feature branch** in the **issue section**, and the branch should be based on the **develop branch**.
 
 
@@ -18,20 +18,20 @@
 2. All collaborators can review the changes in the **Files changed** tab of Pull Request section.
 3. At least **two approvals** from collborators are required to merge a PR.
 4. The merge flow should follow this sequence:
-  '[feature -> develop -> main]'
+    '[feature -> develop -> main]'
 5. Steps to create a Pull Requests:
-  1. Click **New Pull Request**.
-  2. Set **Base** and **Compar** at the top left forner.
-  3. Click the **Create Pull Request** button.
+    1. Click **New Pull Request**.
+    2. Set **Base** and **Compar** at the top left forner.
+    3. Click the **Create Pull Request** button.
 
 
 # **Conflict Resolution**
 1. If the confilct occurs due to changes in **develop branch**:
-  1. Pull the lateds changes from the **develop branch** to your local repository.
-  2. Merge the **develop branch** into your **feature branch** to resolve conflict.
-  3. Push the updated **feature branch** again after resolving conflicts.
+    1. Pull the lateds changes from the **develop branch** to your local repository.
+    2. Merge the **develop branch** into your **feature branch** to resolve conflict.
+    3. Push the updated **feature branch** again after resolving conflicts.
 
-'''
+```
 # Pull the latest changes from develop
 git pull origin develop
 # Switch to the feature branch
@@ -45,4 +45,4 @@ git commit -m "RESOLVE conflict with develop branch"
 
 # Push the updated feature branch
 git push
-'''
+```
