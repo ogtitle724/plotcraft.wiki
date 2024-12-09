@@ -1,5 +1,5 @@
 # **Main branch protection**
-1. **Main branch**** is **read-only**. Users **cannot push** directly to this branch.
+1. 'Main branch' is 'read-only'. Users **cannot push** directly to this branch.
 
 2. **Pull Requests(PR)** are required for merging.
 
@@ -27,16 +27,16 @@
     '[feature -> develop -> main]'
 
 5. Steps to create a Pull Requests:
-    1. Click **New Pull Request**.
-    2. Set **Base** and **Compar** at the top left forner.
-    3. Click the **Create Pull Request** button.
+    * Click **New Pull Request**.
+    * Set **Base** and **Compar** at the top left forner.
+    * Click the **Create Pull Request** button.
 
 
 # **Conflict Resolution**
 1. If the confilct occurs due to changes in **develop branch**:
-    1. Pull the lateds changes from the **develop branch** to your local repository.
-    2. Merge the **develop branch** into your **feature branch** to resolve conflict.
-    3. Push the updated **feature branch** again after resolving conflicts.
+    * Pull the lateds changes from the **develop branch** to your local repository.
+    * Merge the **develop branch** into your **feature branch** to resolve conflict.
+    * Push the updated **feature branch** again after resolving conflicts.
 
 ```
 # Pull the latest changes from develop
