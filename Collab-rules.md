@@ -25,12 +25,12 @@
 # **Commit**
 All commit messages must follow a structured format for clarity and consistency.
 
-## **Commit Format**
+**Commit Format**
 ```
 KEYWORD: descriptive summary of the change
 ```
 
-**Examples:**
+**Examples**
 * ADD: Login page functionality
 * FIX: Resolve crash on user logout
 * UPDATE: Improve error messages on registration form
