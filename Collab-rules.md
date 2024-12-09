@@ -14,6 +14,7 @@
 
 # **Branch**
 1. Each collaborator should work in a `feature branch.`
+
     * Example: `feature/login-page`, `feature/fix-navbar`
 
 2. It is recommended to create `feature branch` in the `issue section`, and the branch should be based on the `develop branch.`
@@ -29,6 +30,7 @@
     | **PATCH**     | Refers to applying a small code change to fix a bug or problem.            |
     | **RESOLVE**   | Used when a bug or issue is resolved, often linked to an issue tracker.    |
 
+
 2. **Feature Implementation**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
@@ -36,6 +38,7 @@
     | **IMPLEMENT** | Specifies the addition or completion of a new feature.                     |
     | **INTRODUCE** | Introduces a new concept, feature, or framework in the codebase.           |
     | **CREATE**    | Highlights the creation of a new component, file, or feature.              |
+
 
 3. **Updates**
     | **Keyword**   | **Meaning**                                                                 |
@@ -45,6 +48,7 @@
     | **REFINE**    | Indicates minor improvements or optimizations in the code.                 |
     | **ENHANCE**   | Emphasizes performance or usability improvements.                          |
 
+
 4. **Refactoring**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
@@ -53,12 +57,14 @@
     | **RENAME**    | Indicates renaming files, variables, or functions.                         |
     | **MOVE**      | Refers to relocating files or code within the repository.                  |
 
+
 5. **Documentation**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **DOCS**      | Refers to changes in documentation.                                        |
     | **COMMENT**   | Adding or modifying comments in the code.                                  |
     | **EXAMPLE**   | Provides sample code or usage examples.                                    |
+
 
 6. **Testing**
     | **Keyword**   | **Meaning**                                                                 |
@@ -82,11 +88,13 @@
     | **REVERT**    | Reverts a previous commit or change.                                       |
     | **ROLLBACK**  | Alternative to `REVERT`, emphasizes undoing a larger change.               |
 
+
 9. **Style and Formatting**
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **STYLE**     | Refers to code style changes (e.g., indentation, formatting).              |
     | **FORMAT**    | Focuses on reformatting code for consistency.                              |
+
 
 10. **Miscellaneous Keywords**
     | **Keyword**   | **Meaning**                                                                 |
@@ -116,6 +124,7 @@
 
 # **Conflict Resolution**
 1. If the confilct occurs due to changes in `develop branch:`
+
     * Pull the lateds changes from the `develop branch` to your local repository.
     * Merge the `develop branch` into your `feature branch` to resolve conflict.
     * Push the updated `feature branch` again after resolving conflicts.
