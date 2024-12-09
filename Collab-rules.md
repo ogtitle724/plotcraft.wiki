@@ -48,6 +48,7 @@ KEYWORD: descriptive summary of the change
 <br>
 
 2. **Feature Implementation**
+
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **ADD**       | Indicates new functionality, files, or features are added.                 |
@@ -57,6 +58,7 @@ KEYWORD: descriptive summary of the change
 <br>
 
 3. **Updates**
+
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **UPDATE**    | Denotes changes or improvements to existing features or files.             |
@@ -66,6 +68,7 @@ KEYWORD: descriptive summary of the change
 <br>
 
 4. **Refactoring**
+
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **REFACTOR**  | Refers to restructuring the code without changing its behavior.            |
@@ -75,6 +78,7 @@ KEYWORD: descriptive summary of the change
 <br>
 
 5. **Documentation**
+
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **DOCS**      | Refers to changes in documentation.                                        |
@@ -83,6 +87,7 @@ KEYWORD: descriptive summary of the change
 <br>
 
 6. **Testing**
+
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **TEST**      | Adds or modifies test cases.                                               |
@@ -91,6 +96,7 @@ KEYWORD: descriptive summary of the change
 <br>
 
 7. **Dependency Management**
+
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **DEPENDENCY**| Adds or updates project dependencies.                                      |
@@ -99,6 +105,7 @@ KEYWORD: descriptive summary of the change
 <br>
 
 8. **Reverting Changes**
+
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **REVERT**    | Reverts a previous commit or change.                                       |
@@ -106,6 +113,7 @@ KEYWORD: descriptive summary of the change
 <br>
 
 9. **Style and Formatting**
+
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **STYLE**     | Refers to code style changes (e.g., indentation, formatting).              |
@@ -113,6 +121,7 @@ KEYWORD: descriptive summary of the change
 <br>
 
 10. **Miscellaneous Keywords**
+
     | **Keyword**   | **Meaning**                                                                 |
     |---------------|-----------------------------------------------------------------------------|
     | **REMOVE**    | Deletes files, code, or dependencies.                                      |
