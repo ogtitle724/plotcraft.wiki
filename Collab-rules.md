@@ -6,8 +6,11 @@
 3. `Approvals Required.`
 
 
+
 # **Project**
 1. All progress and features should be recorded in the `Projcet section` to ensure tracking and collaboration.
+
+
 
 # **Branch**
 1. Each collaborator should work in a `feature branch.`
@@ -15,6 +18,30 @@
 
 2. It is recommended to create `feature branch` in the `issue section`, and the branch should be based on the `develop branch.`
 
+
+
+# **Commit**
+1. Bug Fix
+| **keyWord** | **Meaning** |
+|-------------|-------------|
+| **FIX** | Indicates that the commits fixes a bug or an issues. |
+2. Feature Implementation
+
+3. Updates
+
+4. Refactor
+
+5. Documentation
+
+6. Testing
+
+7. Dependency Management
+
+8. Reverting Changes.
+
+9. Style and Formatting
+
+10. Miscellaneous Keywords
 
 # **Pull Request(PR) Rules**
 1. All commits from a `feature branch` must be merged via a `Pull Request.`
@@ -30,6 +57,7 @@
     * Click `New Pull Request`.
     * Set `Base` and `Compare` at the top left forner.
     * Click the `Create Pull Request` button.
+
 
 
 # **Conflict Resolution**
