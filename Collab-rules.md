@@ -24,7 +24,7 @@
 
 # **Commit**
 All commit messages must follow a structured format for clarity and consistency.
-
+<br><br>
 
 ## **Commit Format**
 ```
