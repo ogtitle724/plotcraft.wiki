@@ -22,7 +22,6 @@
 
 # **Commit**
 1. **Bug Fixs**
-    |---------------|-----------------------------------------------------------------------------|
     | **FIX**       | Indicates that the commit fixes a bug or an issue.                         |
     | **BUGFIX**    | Emphasizes the resolution of a specific bug.                               |
     | **PATCH**     | Refers to applying a small code change to fix a bug or problem.            |
