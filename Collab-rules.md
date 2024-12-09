@@ -22,26 +22,78 @@
 
 # **Commit**
 1. Bug Fix
-    |**keyWord**|**Meaning**|
-    |-------------|-------------|
-    | **FIX** | Indicates that the commits fixes a bug or an issues. |
+    | **Keyword**   | **Meaning**                                                                 |
+    |---------------|-----------------------------------------------------------------------------|
+    | **FIX**       | Indicates that the commit fixes a bug or an issue.                         |
+    | **BUGFIX**    | Emphasizes the resolution of a specific bug.                               |
+    | **PATCH**     | Refers to applying a small code change to fix a bug or problem.            |
+    | **RESOLVE**   | Used when a bug or issue is resolved, often linked to an issue tracker.    |
+
 2. Feature Implementation
+| **Keyword**   | **Meaning**                                                                 |
+|---------------|-----------------------------------------------------------------------------|
+| **ADD**       | Indicates new functionality, files, or features are added.                 |
+| **IMPLEMENT** | Specifies the addition or completion of a new feature.                     |
+| **INTRODUCE** | Introduces a new concept, feature, or framework in the codebase.           |
+| **CREATE**    | Highlights the creation of a new component, file, or feature.              |
 
 3. Updates
+| **Keyword**   | **Meaning**                                                                 |
+|---------------|-----------------------------------------------------------------------------|
+| **UPDATE**    | Denotes changes or improvements to existing features or files.             |
+| **UPGRADE**   | Refers to upgrading dependencies, libraries, or frameworks.                |
+| **REFINE**    | Indicates minor improvements or optimizations in the code.                 |
+| **ENHANCE**   | Emphasizes performance or usability improvements.                          |
 
 4. Refactor
+| **Keyword**   | **Meaning**                                                                 |
+|---------------|-----------------------------------------------------------------------------|
+| **REFACTOR**  | Refers to restructuring the code without changing its behavior.            |
+| **CLEANUP**   | Focuses on removing unnecessary code or files.                             |
+| **RENAME**    | Indicates renaming files, variables, or functions.                         |
+| **MOVE**      | Refers to relocating files or code within the repository.                  |
 
 5. Documentation
+| **Keyword**   | **Meaning**                                                                 |
+|---------------|-----------------------------------------------------------------------------|
+| **DOCS**      | Refers to changes in documentation.                                        |
+| **COMMENT**   | Adding or modifying comments in the code.                                  |
+| **EXAMPLE**   | Provides sample code or usage examples.                                    |
 
 6. Testing
+| **Keyword**   | **Meaning**                                                                 |
+|---------------|-----------------------------------------------------------------------------|
+| **TEST**      | Adds or modifies test cases.                                               |
+| **COVERAGE**  | Indicates improvements in test coverage.                                   |
+| **MOCK**      | Refers to the creation or use of mock data for testing.                    |
+
 
 7. Dependency Management
+| **Keyword**   | **Meaning**                                                                 |
+|---------------|-----------------------------------------------------------------------------|
+| **DEPENDENCY**| Adds or updates project dependencies.                                      |
+| **BUMP**      | Indicates version upgrades for dependencies.                              |
+| **INSTALL**   | Refers to adding a new dependency or library.                              |
+
 
 8. Reverting Changes.
+| **Keyword**   | **Meaning**                                                                 |
+|---------------|-----------------------------------------------------------------------------|
+| **REVERT**    | Reverts a previous commit or change.                                       |
+| **ROLLBACK**  | Alternative to `REVERT`, emphasizes undoing a larger change.               |
 
 9. Style and Formatting
+| **Keyword**   | **Meaning**                                                                 |
+|---------------|-----------------------------------------------------------------------------|
+| **STYLE**     | Refers to code style changes (e.g., indentation, formatting).              |
+| **FORMAT**    | Focuses on reformatting code for consistency.                              |
 
 10. Miscellaneous Keywords
+| **Keyword**   | **Meaning**                                                                 |
+|---------------|-----------------------------------------------------------------------------|
+| **REMOVE**    | Deletes files, code, or dependencies.                                      |
+| **DEPRECATE** | Marks a feature or method as deprecated.                                   |
+| **CONFIG**    | Refers to configuration changes.                                           |
 
 # **Pull Request(PR) Rules**
 1. All commits from a `feature branch` must be merged via a `Pull Request.`
