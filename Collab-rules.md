@@ -4,11 +4,12 @@
 2. `Pull Requests(PR)` are required for merging.
 
 3. `Approvals Required.`
-<br><br><br>
+<br><br><br><br>
+
 
 # **Project**
 1. All progress and features should be recorded in the `Projcet section` to ensure tracking and collaboration.
-
+<br><br><br><br>
 
 
 # **Branch**
@@ -16,7 +17,7 @@
     * Example: `feature/login-page`, `feature/fix-navbar`
 
 2. It is recommended to create `feature branch` in the `issue section`, and the branch should be based on the `develop branch.`
-
+<br><br><br><br>
 
 
 # **Commit**
@@ -93,7 +94,7 @@
     | **REMOVE**    | Deletes files, code, or dependencies.                                      |
     | **DEPRECATE** | Marks a feature or method as deprecated.                                   |
     | **CONFIG**    | Refers to configuration changes.                                           |
-
+<br><br><br><br>
 
 
 # **Pull Request(PR) Rules**
@@ -110,7 +111,7 @@
     * Click `New Pull Request`.
     * Set `Base` and `Compare` at the top left forner.
     * Click the `Create Pull Request` button.
-
+<br><br><br><br>
 
 
 # **Conflict Resolution**
