@@ -151,7 +151,7 @@ KEYWORD: descriptive summary of the change
 # **Conflict Resolution**
 1. If the confilct occurs due to changes in `develop branch:`
 
-    * Pull the lateds changes from the `develop branch` to your local repository.
+    * Pull the latest changes from the `develop branch` to your local repository.
     * Merge the `develop branch` into your `feature branch` to resolve conflict.
     * Push the updated `feature branch` again after resolving conflicts.
 <br>
